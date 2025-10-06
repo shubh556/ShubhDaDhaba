@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubh Da Dhaba!!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            overflow-x: hidden;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100vw;
+            flex: 1;
+            background-color: #aed2f6;
+            background-image: linear-gradient(0deg, #aed2f6 0%, #ffff 100%);
+        }
+
+        .navbar {
+            /* border: 2px solid black; */
+            background-color: #0093E9;
+            background-image: linear-gradient(160deg, #0093E9 0%, #9f0ce8 100%);
+        }
+
+        #navList {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-size: 1.1rem;
+        }
+
+        nav {
+            padding: 7px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            /* font-style: italic; */
+            color: rgb(255, 255, 255);
+            text-shadow: 3px 3px 2px black;
+            font-size: 1.3rem;
+        }
+
+        a {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px black;
+        }
+        .footerbox{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* text-align: center; */
+            height: 30px;
+            background-color: #9f0ce8;
+            background-image: linear-gradient(160deg, #9f0ce8 0%, #0093E9 100%);
+            font-style: bold;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px black;
+            
+        }
+        .content{
+            box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.664);
+            position: relative;
+            background-color: #fff;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            padding: 10px;
+            /* border: 2px solid black; */
+            width: 60%;
+            margin: auto;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 1;
+        }
+        .item1, .item2, .item3{
+            display: flex;
+            justify-content: space-around;
+            border: 2px solid rgb(178, 229, 251);
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0px 0px 5px rgb(0, 0, 0);
+        }
+        img{
+            height: 200px;
+            width: 200px;
+            align-self: center;
+            border-radius: 20px;
+        }
+        .name{
+            text-align: center;
+            font-size: 1.3rem;
+            font-style: italic;
+            border-bottom: 2px solid black;
+            background-color: rgb(228, 148, 252);
+            background-image: linear-gradient(45deg, rgb(174, 255, 247) 0%, rgb(223, 139, 233) 100%);
+            border-radius: 10px;
+        }
+        ol,ul{
+            position: relative;
+            left: 5%;
+        }
+        .ingredients h5, .process h5{
+            font-size: 1.1rem;
+            font-style: italic;
+            position: relative;
+            left: 2%;
+            border-bottom: 2px solid;
+        }
+        .process h5{
+            border-top: 2px solid;
+        }
+        .rightbox{
+            margin: 10px;
+            border-radius: 20px;
+            position: relative;
+            display: flex;
+            transition-property: all;
+            transition-duration: 200ms;
+            transition-timing-function: ease-in;
+            
+            /* overflow: hidden; */
+        }
+        .rightbox:hover{
+            transform: scale(1.2);
+            box-shadow: 0px 0px 20px #000000;
+        }
+        .rightbox .overlay{
+            /* align-self: center; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            width: 200px;
+            position: absolute;
+            background-color: rgba(88, 184, 226, 0.74);
+            border-radius: 20px;
+            transition-property: all;
+            transition-duration: 200ms;
+            transition-timing-function: ease-in;
+            opacity: 0;
+
+        }
+        .rightbox:hover .overlay{
+            opacity: 1;
+        }
+        .rightbox .overlay span{
+            color: #ffffff;
+            text-shadow: 0px 0px 30px rgb(255, 255, 255);
+            font-size: 1.5rem;
+            font-family: fantasy;
+        }
+        @media (max-width : 1250px) {
+            .content{
+                width: 90vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="navbar">
+                <nav>
+                    <div class="logo">
+                        <h3>Shubh Da Dhaba!!</h3>
+                    </div>
+                    <div>
+                        <ul id="navList">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Recipes</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">About Us</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="content">
+                <div class="item1">
+                    <div class="leftbox">
+
+                        <div class="name">
+                            <h4>1. Gulab Jamun</h4>
+                        </div>
+
+                        <div class="ingredients">
+                            <h5>Ingredients</h5>
+                            <ol>
+                                <li>1. Mawa</li>
+                                <li>2. Milk</li>
+                                <li>3. Sugar</li>
+                            </ol>
+                        </div>
+
+                        <div class="process">
+                            <h5>Process</h5>
+                            <ul>
+                                <li>1. Lorem ipsum dolor sit amet consectetur.</li>
+                                <li>2. Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+                                <li>3. Lorem ipsum dolor sit.</li>
+                                <li>4. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="rightbox">
+                        <img src="gulab-jamun-using-mix.jpg" alt="">
+                        <div class="overlay">
+                            <span>Goo Khalo!!</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item2">
+                    <div class="leftbox">
+
+                        <div class="name">
+                            <h4>2. Barfii</h4>
+                        </div>
+
+                        <div class="ingredients">
+                            <h5>Ingredients</h5>
+                            <ol>
+                                <li>1. DryFruits</li>
+                                <li>2. Milk</li>
+                                <li>3. Sugar</li>
+                            </ol>
+                        </div>
+
+                        <div class="process">
+                            <h5>Process</h5>
+                            <ul>
+                                <li>1. Lorem ipsum dolor sit amet consectetur.</li>
+                                <li>2. Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+                                <li>3. Lorem ipsum dolor sit.</li>
+                                <li>4. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="rightbox">
+                        <img src="barfi-recipe-with-milk-powder.jpg" alt="">
+                        <div class="overlay">
+                            <span>Goo Khalo!!</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item3">
+                    <div class="leftbox">
+
+                        <div class="name">
+                            <h4>3. Kaju Katlii</h4>
+                        </div>
+
+                        <div class="ingredients">
+                            <h5>Ingredients</h5>
+                            <ol>
+                                <li>1. Kaju</li>
+                                <li>2. Milk</li>
+                                <li>3. Sugar</li>
+                            </ol>
+                        </div>
+
+                        <div class="process">
+                            <h5>Process</h5>
+                            <ul>
+                                <li>1. Lorem ipsum dolor sit amet consectetur.</li>
+                                <li>2. Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+                                <li>3. Lorem ipsum dolor sit.</li>
+                                <li>4. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="rightbox">
+                        <img src="55048826.jpg" alt="">
+                        <div class="overlay">
+                            <span>Goo Khalo!!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footerbox">
+                <div class="footertext">Copyright &copy; Shubh Da Dhaba All Rights Reserved 2025.</div>
+                <!-- <div class="phonuNum">+91 7805000716</div> -->
+            </div>
+        </footer>
+
+
+    </div>
+
+</body>
+
+</html>
